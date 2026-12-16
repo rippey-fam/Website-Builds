@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>CSS grid testing</title>
+        <style>
+            .container {
+                display: grid;
+                grid-template-columns: 100px 1fr 100px; /* 3 equal columns */
+                grid-template-rows: 100px 1fr; /* rows size to content */
+                gap: 16px; /* space between cells */
+            }
+            .container div {
+                border: 1px black solid;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div style="grid-row: span 2">Item 1</div>
+            <div style="background-color: blue; grid-column: span 2">Item 2</div>
+            <div>
+                CANVAS!!
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+            </div>
+            <div>Item 3</div>
+            <!-- wraps to next row -->
+        </div>
+    </body>
+</html>
